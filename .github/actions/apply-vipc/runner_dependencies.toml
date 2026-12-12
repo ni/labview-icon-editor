@@ -4,7 +4,7 @@ labview-version = "2020"
 labview_bitness = "64"
 
 [dependencies]
-astemes_lib_lunit = "2.0.13.6"
+astemes_lib_lunit = "2.1.1.6"
 hse_lib_git_api = "2.3.4.176"
 jki_lib_serialization = "1.0.1.14"
 jki_lib_state_machine = "2024.0.3.23"

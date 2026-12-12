@@ -3,7 +3,7 @@
 
 version = 2
 revision = 0
-updated-at = "2026-11-14T09:03:51.359482989Z"
+updated-at = "2026-12-12T09:04:19.573250648Z"
 requires-labview = "2020"
 
 [[vipm.repo]]
@@ -12,13 +12,13 @@ uri = "http://www.jkisoft.com/packages"
 
 [[package]]
 name = "astemes_lib_lunit"
-version = "2.0.13.6"
+version = "2.1.1.6"
 manager = "vipm"
 resolution-source = "repo"
 
 [[package.source]]
 repo = "VIPM Community"
-checksum = "md5:57bc42bcfdfcf898ef5e00651992a015"
+checksum = "md5:19a9a27f8af6ba79cda264be36fcf675"
 
 [[package]]
 name = "hse_lib_git_api"
