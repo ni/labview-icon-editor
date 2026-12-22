@@ -1,5 +1,8 @@
 name: Build LVLIBP with Docker (Windows)
 
+permissions:
+  contents: read
+
 on:
   workflow_dispatch:
     inputs:

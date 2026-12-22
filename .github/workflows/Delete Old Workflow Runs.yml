@@ -1,4 +1,8 @@
 name: Delete old workflow runs
+
+permissions:
+  contents: read
+
 on:
   workflow_dispatch:
     inputs:
@@ -51,7 +55,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       actions: write
-      contents: read
     steps:
       - name: Delete workflow runs
         uses: Mattraks/delete-workflow-runs@v2
