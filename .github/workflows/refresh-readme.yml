@@ -7,10 +7,12 @@ on:
     types: [completed]
 
 permissions:
-  contents: write            # allow bot commits, nothing more
+  contents: read
 
 jobs:
   update-readme:
+    permissions:
+      contents: write
     if: github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     env:
